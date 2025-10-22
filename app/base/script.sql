@@ -11,6 +11,9 @@ USE budget_2025;
 -- TABLES PRINCIPALES
 -- =====================
 
+
+
+
 CREATE TABLE macro_aggregates (
   id INT AUTO_INCREMENT PRIMARY KEY,
   year INT NOT NULL,
